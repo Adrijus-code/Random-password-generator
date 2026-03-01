@@ -26,5 +26,5 @@ function generatePassword(){
     console.log(firstPassword)
     console.log(secondPassword)
 }
-
+ 
 // Turi loopint per array pasirinkt random chara prie passwordo ir tada textcontenta padaryt i passworda, turi but 15 charu ilgio
